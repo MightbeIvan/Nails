@@ -1,31 +1,47 @@
 /* ==========================================
    General Page Sections
 ========================================== */
+/* Reset the document and body spacing. */
 html, body{
+    /* Removes or sets spacing outside the element. */
     margin:0;
+    /* Adds internal spacing around the element content. */
     padding:0;
 }
 
+/* Apply the base page colors. */
 body{
+    /* Sets the element background color or image. */
     background:#f5f5f5;
+    /* Sets the text or icon color. */
     color:#222;
 }
 
+/* Add consistent page section spacing. */
 section{
+    /* Adds internal spacing around the element content. */
     padding:80px 40px;
 }
 
+/* Style primary page headings. */
 h1{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Controls the text size. */
     font-size:3rem;
+    /* Adds space below the element. */
     margin-bottom:20px;
 }
 
+/* Add spacing below secondary headings. */
 h2{
+    /* Adds space below the element. */
     margin-bottom:15px;
 }
 
+/* Improve paragraph line spacing. */
 p{
+    /* Controls spacing between lines of text. */
     line-height:1.6;
 }
 
@@ -33,86 +49,146 @@ p{
    NAVBAR
 ========================= */
 
+/* Create the sticky top navigation bar. */
 .navbar{
+    /* Sets the element background color or image. */
     background:#131313;
+    /* Sets the element height. */
     height:80px;
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the main flex or grid axis. */
     justify-content:center;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Controls how the element is positioned. */
     position:sticky;
+    /* Positions the element from the top. */
     top:0;
+    /* Controls which elements appear above others. */
     z-index:999;
 }
 
+/* Center and align the navbar content. */
 .navbar__container{
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the main flex or grid axis. */
     justify-content:space-between;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Sets the element width. */
     width:100%;
+    /* Limits how wide the element can grow. */
     max-width:1300px;
+    /* Removes or sets spacing outside the element. */
     margin:0 auto;
+    /* Adds internal spacing around the element content. */
     padding:0 50px;
 }
 
+/* Style the brand logo. */
 #navbar__logo{
+    /* Controls the text size. */
     font-size:2rem;
+    /* Controls how bold the text appears. */
     font-weight:bold;
+    /* Adds the gradient or image used for the background. */
     background-image:linear-gradient(to top,#ff0844,#ffb199);
+    /* Makes the gradient clip to the text shape in WebKit browsers. */
     -webkit-background-clip:text;
+    /* Makes filled text transparent so the gradient remains visible. */
     -webkit-text-fill-color:transparent;
+    /* Changes the mouse cursor over the element. */
     cursor:pointer;
+    /* Controls text decorations such as underlines. */
     text-decoration:none;
 }
 
 /* MENU */
+/* Lay out the navigation links. */
 .navbar__menu{
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Removes or customizes list markers. */
     list-style:none;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Removes or sets spacing outside the element. */
     margin:0;
+    /* Adds internal spacing around the element content. */
     padding:0;
 }
 
+/* Give each navigation item a consistent height. */
 .navbar__item{
+    /* Sets the element height. */
     height:80px;
 }
 
 /* LINKS */
+/* Style the navigation text links. */
 .navbar__links{
+    /* Sets the text or icon color. */
     color:#fff;
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Aligns items along the main flex or grid axis. */
     justify-content:center;
+    /* Controls text decorations such as underlines. */
     text-decoration:none;
+    /* Adds internal spacing around the element content. */
     padding:0 1rem;
+    /* Sets the element height. */
     height:100%;
+    /* Animates changes smoothly over time. */
     transition:0.3s ease;
 }
 
+/* Highlight a navigation link on hover. */
 .navbar__links:hover{
+    /* Sets the text or icon color. */
     color:#f77062;
 }
 
 /* BUTTON */
+/* Group and align the navigation button. */
 .navbar__btn{
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Adds internal spacing around the element content. */
     padding:0 1rem;
 }
 
+/* Style the reusable call-to-action button. */
 .button{
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the main flex or grid axis. */
     justify-content:center;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Controls text decorations such as underlines. */
     text-decoration:none;
+    /* Adds internal spacing around the element content. */
     padding:10px 20px;
+    /* Rounds the corners of the element. */
     border-radius:4px;
+    /* Sets the element background color or image. */
     background:#f77062;
+    /* Sets the text or icon color. */
     color:#fff;
+    /* Animates changes smoothly over time. */
     transition:0.3s ease;
 }
 
+/* Change the button appearance on hover. */
 .button:hover{
+    /* Sets the element background color or image. */
     background:#4837ff;
 }
 
@@ -120,81 +196,133 @@ p{
    MOBILE NAVBAR
 ========================= */
 
+/* Improve paragraph line spacing. */
 @media screen and (max-width:960px){
 
+    /* Center and align the navbar content. */
     .navbar__container{
+        /* Adds internal spacing around the element content. */
         padding:0 20px;
     }
 
+    /* Lay out the navigation links. */
     .navbar__menu{
+        /* Chooses how the element is laid out. */
         display:grid;
+        /* Defines the number and width of grid columns. */
         grid-template-columns:1fr;
+        /* Controls how the element is positioned. */
         position:absolute;
+        /* Positions the element from the top. */
         top:-1000px;
+        /* Positions the element from the left. */
         left:0;
+        /* Sets the element width. */
         width:100%;
+        /* Sets the element background color or image. */
         background:#131313;
+        /* Controls how transparent the element is. */
         opacity:0;
+        /* Animates changes smoothly over time. */
         transition:0.5s ease;
+        /* Controls which elements appear above others. */
         z-index:-1;
     }
 
+    /* Reveal the active mobile navigation menu. */
     .navbar__menu.active{
+        /* Positions the element from the top. */
         top:80px;
+        /* Controls how transparent the element is. */
         opacity:1;
+        /* Controls which elements appear above others. */
         z-index:99;
     }
 
+    /* Give each navigation item a consistent height. */
     .navbar__item{
+        /* Sets the element width. */
         width:100%;
     }
 
+    /* Style the navigation text links. */
     .navbar__links{
+        /* Aligns text within the element. */
         text-align:center;
+        /* Adds internal spacing around the element content. */
         padding:2rem;
+        /* Sets the element width. */
         width:100%;
+        /* Chooses how the element is laid out. */
         display:block;
     }
 
+    /* Group and align the navigation button. */
     .navbar__btn{
+        /* Sets the element width. */
         width:100%;
+        /* Chooses how the element is laid out. */
         display:flex;
+        /* Aligns items along the main flex or grid axis. */
         justify-content:center;
+        /* Adds internal spacing around the element content. */
         padding:20px;
     }
 
+    /* Style the reusable call-to-action button. */
     .button{
+        /* Sets the element width. */
         width:80%;
+        /* Sets the element height. */
         height:60px;
     }
 
     /* hamburger bars */
+    /* Draw each hamburger menu bar. */
     .navbar__toggle .bar{
+        /* Sets the element width. */
         width:25px;
+        /* Sets the element height. */
         height:3px;
+        /* Removes or sets spacing outside the element. */
         margin:5px auto;
+        /* Chooses how the element is laid out. */
         display:block;
+        /* Sets the element background color or image. */
         background:#fff;
+        /* Animates changes smoothly over time. */
         transition:0.3s;
+        /* Changes the mouse cursor over the element. */
         cursor:pointer;
     }
 
+    /* Position the mobile menu trigger. */
     #mobile-menu{
+        /* Controls how the element is positioned. */
         position:absolute;
+        /* Positions the element from the top. */
         top:20px;
+        /* Positions the element from the right. */
         right:20px;
+        /* Changes the mouse cursor over the element. */
         cursor:pointer;
     }
 
+    /* Hide the middle bar when the menu is open. */
     #mobile-menu.is-active .bar:nth-child(2){
+        /* Controls how transparent the element is. */
         opacity:0;
     }
 
+    /* Rotate the first bar into the open-menu position. */
     #mobile-menu.is-active .bar:nth-child(1){
+        /* Moves, scales, or rotates the element. */
         transform:translateY(8px) rotate(45deg);
     }
 
+    /* Rotate the third bar into the open-menu position. */
     #mobile-menu.is-active .bar:nth-child(3){
+        /* Moves, scales, or rotates the element. */
         transform:translateY(-8px) rotate(-45deg);
     }
 }
@@ -202,75 +330,124 @@ p{
    SERVICES PAGE
 ========================================== */
 
+/* Set the services section background. */
 .services{
+    /* Sets the element background color or image. */
     background:#f7f7f7;
 }
 
+/* Center the services section heading. */
 .services__header{
+    /* Limits how wide the element can grow. */
     max-width:700px;
+    /* Removes or sets spacing outside the element. */
     margin:0 auto 60px;
+    /* Aligns text within the element. */
     text-align:center;
 }
 
+/* Arrange service cards in a responsive grid. */
 .services__container{
+    /* Limits how wide the element can grow. */
     max-width:1200px;
+    /* Removes or sets spacing outside the element. */
     margin:auto;
 
+    /* Chooses how the element is laid out. */
     display:grid;
+    /* Defines the number and width of grid columns. */
     grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    /* Adds space between grid or flex items. */
     gap:30px;
 }
 
+/* Style an individual service card. */
 .service__card{
+    /* Sets the element background color or image. */
     background:white;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Controls whether overflowing content is visible or clipped. */
     overflow:hidden;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 10px 20px rgba(0,0,0,.1);
+    /* Animates changes smoothly over time. */
     transition:.3s;
 }
 
+/* Lift a service card on hover. */
 .service__card:hover{
+    /* Moves, scales, or rotates the element. */
     transform:translateY(-10px);
 }
 
+/* Style the service card image area. */
 .service__image{
+    /* Sets the element height. */
     height:220px;
+    /* Sets the element background color or image. */
     background:#d8d8d8;
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the main flex or grid axis. */
     justify-content:center;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Sets the text or icon color. */
     color:#666;
 }
 
+/* Center the service card title. */
 .service__card h2{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Adds space above the element. */
     margin-top:20px;
 }
 
+/* Center and pad the service card description. */
 .service__card p{
+    /* Adds internal spacing around the element content. */
     padding:15px 20px;
+    /* Aligns text within the element. */
     text-align:center;
 }
 
+/* Style the service card price or detail heading. */
 .service__card h3{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Sets the text or icon color. */
     color:#f77062;
+    /* Controls the text size. */
     font-size:1.8rem;
 }
 
+/* Apply a shared transition to service buttons. */
 .service__button{
+    /* Chooses how the element is laid out. */
     display:block;
+    /* Sets the element width. */
     width:80%;
+    /* Removes or sets spacing outside the element. */
     margin:25px auto;
+    /* Aligns text within the element. */
     text-align:center;
+    /* Controls text decorations such as underlines. */
     text-decoration:none;
+    /* Sets the element background color or image. */
     background:#f77062;
+    /* Sets the text or icon color. */
     color:white;
+    /* Adds internal spacing around the element content. */
     padding:12px;
+    /* Rounds the corners of the element. */
     border-radius:8px;
 }
 
+/* Change the service button appearance on hover. */
 .service__button:hover{
+    /* Sets the element background color or image. */
     background:#4837ff;
 }
 
@@ -278,60 +455,97 @@ p{
    APPOINTMENT PAGE
 ========================================== */
 
+/* Style the appointment page section. */
 .appointment{
+    /* Sets the element background color or image. */
     background:#f7f7f7;
 }
 
+/* Create the appointment form card. */
 .appointment__container{
+    /* Limits how wide the element can grow. */
     max-width:700px;
+    /* Removes or sets spacing outside the element. */
     margin:auto;
+    /* Sets the element background color or image. */
     background:white;
+    /* Adds internal spacing around the element content. */
     padding:40px;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 10px 20px rgba(0,0,0,.1);
 }
 
+/* Center the appointment introduction text. */
 .appointment p{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Adds space below the element. */
     margin-bottom:30px;
 }
 
+/* Lay out appointment fields vertically. */
 .appointment form{
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Sets the flex-direction layout or appearance value. */
     flex-direction:column;
 }
 
+/* Style appointment field labels. */
 .appointment label{
+    /* Adds space above the element. */
     margin-top:20px;
+    /* Adds space below the element. */
     margin-bottom:8px;
+    /* Controls how bold the text appears. */
     font-weight:bold;
 }
 
 .appointment input,
 .appointment select,
+/* Style the appointment text area. */
 .appointment textarea{
+    /* Adds internal spacing around the element content. */
     padding:14px;
+    /* Sets the border width, style, and color. */
     border:1px solid #ccc;
+    /* Rounds the corners of the element. */
     border-radius:8px;
+    /* Controls the text size. */
     font-size:16px;
 }
 
+/* Style the appointment text area. */
 .appointment textarea{
+    /* Controls whether a textarea can be resized. */
     resize:vertical;
 }
 
+/* Apply a shared transition to appointment buttons. */
 .appointment__button{
+    /* Adds space above the element. */
     margin-top:30px;
+    /* Adds internal spacing around the element content. */
     padding:15px;
+    /* Sets the border width, style, and color. */
     border:none;
+    /* Rounds the corners of the element. */
     border-radius:8px;
+    /* Sets the element background color or image. */
     background:#f77062;
+    /* Sets the text or icon color. */
     color:white;
+    /* Changes the mouse cursor over the element. */
     cursor:pointer;
+    /* Controls the text size. */
     font-size:18px;
 }
 
+/* Change the appointment button on hover. */
 .appointment__button:hover{
+    /* Sets the element background color or image. */
     background:#4837ff;
 }
 
@@ -339,75 +553,123 @@ p{
    CONTACT PAGE
 ========================================== */
 
+/* Style the contact page section. */
 .contact{
+    /* Sets the element background color or image. */
     background:#f7f7f7;
 }
 
+/* Constrain and center the contact content. */
 .contact__container{
+    /* Limits how wide the element can grow. */
     max-width:1100px;
+    /* Removes or sets spacing outside the element. */
     margin:auto;
 }
 
+/* Arrange contact detail cards. */
 .contact__info{
+    /* Chooses how the element is laid out. */
     display:grid;
+    /* Defines the number and width of grid columns. */
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    /* Adds space between grid or flex items. */
     gap:20px;
+    /* Removes or sets spacing outside the element. */
     margin:50px 0;
 }
 
+/* Style an individual contact detail card. */
 .contact__card{
+    /* Sets the element background color or image. */
     background:white;
+    /* Adds internal spacing around the element content. */
     padding:30px;
+    /* Aligns text within the element. */
     text-align:center;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 8px 18px rgba(0,0,0,.1);
 }
 
+/* Style the contact form heading. */
 .contact__title{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Removes or sets spacing outside the element. */
     margin:40px 0 20px;
 }
 
+/* Lay out the contact form vertically. */
 .contact form{
+    /* Sets the element background color or image. */
     background:white;
+    /* Adds internal spacing around the element content. */
     padding:40px;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 8px 18px rgba(0,0,0,.1);
 
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Sets the flex-direction layout or appearance value. */
     flex-direction:column;
 }
 
+/* Style contact field labels. */
 .contact label{
+    /* Adds space above the element. */
     margin-top:18px;
+    /* Adds space below the element. */
     margin-bottom:8px;
+    /* Controls how bold the text appears. */
     font-weight:bold;
 }
 
 .contact input,
+/* Style the contact text area. */
 .contact textarea{
+    /* Adds internal spacing around the element content. */
     padding:14px;
+    /* Sets the border width, style, and color. */
     border:1px solid #ccc;
+    /* Rounds the corners of the element. */
     border-radius:8px;
+    /* Controls the text size. */
     font-size:16px;
 }
 
+/* Style the contact text area. */
 .contact textarea{
+    /* Controls whether a textarea can be resized. */
     resize:vertical;
 }
 
+/* Apply a shared transition to contact buttons. */
 .contact__button{
+    /* Adds space above the element. */
     margin-top:30px;
+    /* Adds internal spacing around the element content. */
     padding:15px;
+    /* Sets the element background color or image. */
     background:#f77062;
+    /* Sets the text or icon color. */
     color:white;
+    /* Sets the border width, style, and color. */
     border:none;
+    /* Rounds the corners of the element. */
     border-radius:8px;
+    /* Changes the mouse cursor over the element. */
     cursor:pointer;
+    /* Controls the text size. */
     font-size:18px;
 }
 
+/* Change the contact button on hover. */
 .contact__button:hover{
+    /* Sets the element background color or image. */
     background:#4837ff;
 }
 
@@ -415,22 +677,31 @@ p{
    MOBILE
 ========================================== */
 
+/* Improve paragraph line spacing. */
 @media screen and (max-width:768px){
 
+    /* Add consistent page section spacing. */
     section{
+        /* Adds internal spacing around the element content. */
         padding:60px 20px;
     }
 
+    /* Style primary page headings. */
     h1{
+        /* Controls the text size. */
         font-size:2.2rem;
     }
 
     .appointment__container,
+    /* Lay out the contact form vertically. */
     .contact form{
+        /* Adds internal spacing around the element content. */
         padding:25px;
     }
 
+    /* Style the service card image area. */
     .service__image{
+        /* Sets the element height. */
         height:180px;
     }
 }
@@ -438,72 +709,117 @@ p{
    APPOINTMENT PAGE
 ================================================== */
 
+/* Style the appointment page section. */
 .appointment{
+    /* Sets the element background color or image. */
     background:#f8f8f8;
 }
 
+/* Create the appointment form card. */
 .appointment__container{
+    /* Limits how wide the element can grow. */
     max-width:700px;
+    /* Removes or sets spacing outside the element. */
     margin:auto;
+    /* Sets the element background color or image. */
     background:white;
+    /* Adds internal spacing around the element content. */
     padding:40px;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 10px 25px rgba(0,0,0,.1);
 }
 
+/* Center the appointment introduction text. */
 .appointment p{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Adds space below the element. */
     margin-bottom:25px;
+    /* Sets the text or icon color. */
     color:#555;
 }
 
+/* Lay out appointment fields vertically. */
 .appointment form{
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Sets the flex-direction layout or appearance value. */
     flex-direction:column;
 }
 
+/* Style appointment field labels. */
 .appointment label{
+    /* Adds space above the element. */
     margin-top:18px;
+    /* Adds space below the element. */
     margin-bottom:8px;
+    /* Controls how bold the text appears. */
     font-weight:bold;
 }
 
 .appointment input,
 .appointment select,
+/* Style the appointment text area. */
 .appointment textarea{
+    /* Adds internal spacing around the element content. */
     padding:14px;
+    /* Sets the border width, style, and color. */
     border:1px solid #ccc;
+    /* Rounds the corners of the element. */
     border-radius:10px;
+    /* Controls the text size. */
     font-size:16px;
+    /* Sets the outline shown around the element while editing. */
     outline:none;
+    /* Animates changes smoothly over time. */
     transition:.3s;
 }
 
 .appointment input:focus,
 .appointment select:focus,
+/* Highlight the focused appointment text area. */
 .appointment textarea:focus{
+    /* Sets the border-color layout or appearance value. */
     border-color:#f77062;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 0 0 2px rgba(247,112,98,.2);
 }
 
+/* Style the appointment text area. */
 .appointment textarea{
+    /* Controls whether a textarea can be resized. */
     resize:vertical;
 }
 
+/* Apply a shared transition to appointment buttons. */
 .appointment__button{
+    /* Adds space above the element. */
     margin-top:30px;
+    /* Adds internal spacing around the element content. */
     padding:15px;
+    /* Sets the border width, style, and color. */
     border:none;
+    /* Rounds the corners of the element. */
     border-radius:10px;
+    /* Sets the element background color or image. */
     background:#f77062;
+    /* Sets the text or icon color. */
     color:white;
+    /* Controls the text size. */
     font-size:18px;
+    /* Changes the mouse cursor over the element. */
     cursor:pointer;
+    /* Animates changes smoothly over time. */
     transition:.3s;
 }
 
+/* Change the appointment button on hover. */
 .appointment__button:hover{
+    /* Sets the element background color or image. */
     background:#4837ff;
+    /* Moves, scales, or rotates the element. */
     transform:translateY(-2px);
 }
 
@@ -511,90 +827,148 @@ p{
    CONTACT PAGE
 ================================================== */
 
+/* Style the contact page section. */
 .contact{
+    /* Sets the element background color or image. */
     background:#f8f8f8;
 }
 
+/* Constrain and center the contact content. */
 .contact__container{
+    /* Limits how wide the element can grow. */
     max-width:1100px;
+    /* Removes or sets spacing outside the element. */
     margin:auto;
 }
 
+/* Arrange contact detail cards. */
 .contact__info{
+    /* Chooses how the element is laid out. */
     display:grid;
+    /* Defines the number and width of grid columns. */
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    /* Adds space between grid or flex items. */
     gap:20px;
+    /* Removes or sets spacing outside the element. */
     margin:50px 0;
 }
 
+/* Style an individual contact detail card. */
 .contact__card{
+    /* Sets the element background color or image. */
     background:white;
+    /* Adds internal spacing around the element content. */
     padding:30px;
+    /* Aligns text within the element. */
     text-align:center;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 10px 25px rgba(0,0,0,.1);
+    /* Animates changes smoothly over time. */
     transition:.3s;
 }
 
+/* Lift a contact card on hover. */
 .contact__card:hover{
+    /* Moves, scales, or rotates the element. */
     transform:translateY(-6px);
 }
 
+/* Style the contact form heading. */
 .contact__title{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Removes or sets spacing outside the element. */
     margin:40px 0 20px;
 }
 
+/* Lay out the contact form vertically. */
 .contact form{
+    /* Sets the element background color or image. */
     background:white;
+    /* Adds internal spacing around the element content. */
     padding:40px;
+    /* Rounds the corners of the element. */
     border-radius:15px;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 10px 25px rgba(0,0,0,.1);
 
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Sets the flex-direction layout or appearance value. */
     flex-direction:column;
 }
 
+/* Style contact field labels. */
 .contact label{
+    /* Adds space above the element. */
     margin-top:18px;
+    /* Adds space below the element. */
     margin-bottom:8px;
+    /* Controls how bold the text appears. */
     font-weight:bold;
 }
 
 .contact input,
+/* Style the contact text area. */
 .contact textarea{
+    /* Adds internal spacing around the element content. */
     padding:14px;
+    /* Sets the border width, style, and color. */
     border:1px solid #ccc;
+    /* Rounds the corners of the element. */
     border-radius:10px;
+    /* Controls the text size. */
     font-size:16px;
+    /* Sets the outline shown around the element while editing. */
     outline:none;
+    /* Animates changes smoothly over time. */
     transition:.3s;
 }
 
 .contact input:focus,
+/* Highlight the focused contact text area. */
 .contact textarea:focus{
+    /* Sets the border-color layout or appearance value. */
     border-color:#f77062;
+    /* Adds a soft or elevated shadow around the element. */
     box-shadow:0 0 0 2px rgba(247,112,98,.2);
 }
 
+/* Style the contact text area. */
 .contact textarea{
+    /* Controls whether a textarea can be resized. */
     resize:vertical;
 }
 
+/* Apply a shared transition to contact buttons. */
 .contact__button{
+    /* Adds space above the element. */
     margin-top:30px;
+    /* Adds internal spacing around the element content. */
     padding:15px;
+    /* Sets the element background color or image. */
     background:#f77062;
+    /* Sets the text or icon color. */
     color:white;
+    /* Sets the border width, style, and color. */
     border:none;
+    /* Rounds the corners of the element. */
     border-radius:10px;
+    /* Controls the text size. */
     font-size:18px;
+    /* Changes the mouse cursor over the element. */
     cursor:pointer;
+    /* Animates changes smoothly over time. */
     transition:.3s;
 }
 
+/* Change the contact button on hover. */
 .contact__button:hover{
+    /* Sets the element background color or image. */
     background:#4837ff;
+    /* Moves, scales, or rotates the element. */
     transform:translateY(-2px);
 }
 
@@ -602,15 +976,23 @@ p{
    FOOTER (OPTIONAL)
 ================================================== */
 
+/* Style the page footer. */
 .footer{
+    /* Sets the element background color or image. */
     background:#131313;
+    /* Sets the text or icon color. */
     color:white;
+    /* Aligns text within the element. */
     text-align:center;
+    /* Adds internal spacing around the element content. */
     padding:40px 20px;
+    /* Adds space above the element. */
     margin-top:80px;
 }
 
+/* Style footer paragraph text. */
 .footer p{
+    /* Sets the text or icon color. */
     color:#aaa;
 }
 
@@ -622,22 +1004,33 @@ button,
 .service__button,
 .hero__button,
 .contact__button,
+/* Apply a shared transition to appointment buttons. */
 .appointment__button{
+    /* Animates changes smoothly over time. */
     transition:all .3s ease;
 }
 
 /* subtle fade-in effect for sections */
+/* Add consistent page section spacing. */
 section{
+    /* Sets the animation layout or appearance value. */
     animation:fadeIn .6s ease-in;
 }
 
+/* Define the animation steps. */
 @keyframes fadeIn{
+    /* Set the starting animation state. */
     from{
+        /* Controls how transparent the element is. */
         opacity:0;
+        /* Moves, scales, or rotates the element. */
         transform:translateY(10px);
     }
+    /* Set the ending animation state. */
     to{
+        /* Controls how transparent the element is. */
         opacity:1;
+        /* Moves, scales, or rotates the element. */
         transform:translateY(0);
     }
 }
@@ -646,14 +1039,19 @@ section{
    FINAL MOBILE FIXES
 ================================================== */
 
+/* Improve paragraph line spacing. */
 @media screen and (max-width:960px){
 
     .appointment__container,
+    /* Lay out the contact form vertically. */
     .contact form{
+        /* Adds internal spacing around the element content. */
         padding:25px;
     }
 
+    /* Arrange contact detail cards. */
     .contact__info{
+        /* Defines the number and width of grid columns. */
         grid-template-columns:1fr;
     }
 }
@@ -661,52 +1059,84 @@ section{
    GALLERY PAGE
 ================================================== */
 
+/* Style the gallery page section. */
 .gallery{
+    /* Sets the element background color or image. */
     background:#f8f8f8;
+    /* Adds internal spacing around the element content. */
     padding:80px 40px;
 }
 
+/* Center and style the gallery heading. */
 .gallery__header{
+    /* Aligns text within the element. */
     text-align:center;
+    /* Limits how wide the element can grow. */
     max-width:700px;
+    /* Removes or sets spacing outside the element. */
     margin:0 auto 50px;
 }
 
+/* Style the gallery page heading. */
 .gallery__header h1{
+    /* Controls the text size. */
     font-size:3rem;
+    /* Adds space below the element. */
     margin-bottom:10px;
 }
 
+/* Style the gallery heading description. */
 .gallery__header p{
+    /* Sets the text or icon color. */
     color:#666;
 }
 
+/* Arrange gallery items in a responsive grid. */
 .gallery__container{
+    /* Limits how wide the element can grow. */
     max-width:1200px;
+    /* Removes or sets spacing outside the element. */
     margin:auto;
 
+    /* Chooses how the element is laid out. */
     display:grid;
+    /* Defines the number and width of grid columns. */
     grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+    /* Adds space between grid or flex items. */
     gap:20px;
 }
 
+/* Style an individual gallery tile. */
 .gallery__item{
+    /* Sets the element height. */
     height:250px;
+    /* Sets the element background color or image. */
     background:#ddd;
+    /* Rounds the corners of the element. */
     border-radius:15px;
 
+    /* Chooses how the element is laid out. */
     display:flex;
+    /* Aligns items along the cross flex or grid axis. */
     align-items:center;
+    /* Aligns items along the main flex or grid axis. */
     justify-content:center;
 
+    /* Sets the text or icon color. */
     color:#666;
+    /* Controls how bold the text appears. */
     font-weight:bold;
 
+    /* Animates changes smoothly over time. */
     transition:.3s;
+    /* Changes the mouse cursor over the element. */
     cursor:pointer;
 }
 
+/* Expand and brighten a gallery tile on hover. */
 .gallery__item:hover{
+    /* Moves, scales, or rotates the element. */
     transform:scale(1.05);
+    /* Sets the element background color or image. */
     background:#ccc;
 }
